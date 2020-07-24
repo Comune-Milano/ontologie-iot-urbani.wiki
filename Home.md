@@ -1,1 +1,1 @@
-Welcome to the ontologie-mobilita-sostenibile wiki!
+Welcome to the ontologie-iot-urbani wiki!
