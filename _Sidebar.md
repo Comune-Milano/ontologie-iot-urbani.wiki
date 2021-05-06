@@ -17,7 +17,7 @@
 * [Competency Question](https://github.com/Comune-Milano/ontologie-iot-urbani/blob/master/requisiti/CompetencyQuestion.xlsx)
 
 #### English
-* [English sample](https://github.com/Comune-Milano/ontologie-iot-urbani/wiki/English_Sample)
+* [English sample](https://github.com/Comune-Milano/ontologie-iot-urbani/wiki/English-Sample)
 
 ***
 ## Implementazione
