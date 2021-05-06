@@ -12,9 +12,12 @@
 * [User Story per le Infrastrutture di Ricarica](https://github.com/Comune-Milano/ontologie-iot-urbani/wiki/User-Story-Infrastrutture_di_Ricarica)
 * [User Story per le Aree di Mobilità](https://github.com/Comune-Milano/ontologie-iot-urbani/wiki/User-Story-Aree_di_Mobilita)
 
-#### Requisiti
+### Requisiti
 * [Fact](https://github.com/Comune-Milano/ontologie-iot-urbani/blob/master/requisiti/Fact.xlsx)
 * [Competency Question](https://github.com/Comune-Milano/ontologie-iot-urbani/blob/master/requisiti/CompetencyQuestion.xlsx)
+
+#### English
+* [English sample](https://github.com/Comune-Milano/ontologie-iot-urbani/wiki/English_Sample)
 
 ***
 ## Implementazione
