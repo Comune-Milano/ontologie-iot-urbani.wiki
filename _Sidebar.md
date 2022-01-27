@@ -21,6 +21,7 @@
 
 ***
 ## Implementazione
+* [Diagrammi](https://github.com/Comune-Milano/ontologie-iot-urbani/tree/master/diagrams)
 * [Ontologie (OWL)](https://github.com/Comune-Milano/ontologie-iot-urbani/tree/master/onto)
 * [Documentazione](https://github.com/Comune-Milano/ontologie-iot-urbani/tree/master/docs)
 
